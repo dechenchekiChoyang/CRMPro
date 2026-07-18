@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CRMPro | Customer Management</title>
+
+<link rel="stylesheet" href="customer.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<span>CRMPro</span>
+
+</div>
+
+<ul>
+
+<li onclick="window.location='dashboard.html'">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</li>
+
+<li class="active">
+
+<i class="fa-solid fa-users"></i>
+
+Customers
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-user-plus"></i>
+
+Leads
+
+</li>
+
+<li>
+
+<i class="fa-solid fa-chart-column"></i>
+
+Reports
+
+</li>
+
+<li id="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+<div class="header">
+
+<h2>Customer Management</h2>
+
+<button id="addCustomerBtn">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Customer
+
+</button>
+
+</div>
+
+<!-- Search -->
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search by Name, Email or Company...">
+
+</div>
+
+<!-- Customer Table -->
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+<th>Company</th>
+
+<th>Status</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="customerTable">
+
+<!-- Data will come from JavaScript -->
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<!-- Add/Edit Customer Modal -->
+
+<div class="modal" id="customerModal">
+
+<div class="modal-content">
+
+<h2 id="modalTitle">
+
+Add Customer
+
+</h2>
+
+<form id="customerForm">
+
+<input type="hidden" id="customerId">
+
+<div class="form-group">
+
+<label>Customer Name</label>
+
+<input
+type="text"
+id="name"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+id="email"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Phone</label>
+
+<input
+type="text"
+id="phone"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Company</label>
+
+<input
+type="text"
+id="company"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Address</label>
+
+<textarea
+id="address"
+rows="3"></textarea>
+
+</div>
+
+<div class="buttons">
+
+<button
+type="submit"
+class="save">
+
+Save Customer
+
+</button>
+
+<button
+type="button"
+class="cancel"
+id="closeModal">
+
+Cancel
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="storage.js"></script>
+<script src="customer.js"></script>
+
+</body>
+
+</html>

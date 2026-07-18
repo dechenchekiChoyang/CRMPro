@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMPro | Login</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Side -->
+        <div class="left-panel">
+
+            <div class="content">
+
+                <h1>CRMPro</h1>
+
+                <p>
+                    Customer Relationship Management System
+                </p>
+
+                <ul>
+
+                    <li><i class="fa-solid fa-circle-check"></i> Manage Customers</li>
+
+                    <li><i class="fa-solid fa-circle-check"></i> Dashboard Analytics</li>
+
+                    <li><i class="fa-solid fa-circle-check"></i> Secure Login</li>
+
+                    <li><i class="fa-solid fa-circle-check"></i> Professional CRM</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="right-panel">
+
+            <form id="loginForm">
+
+                <h2>Welcome Back</h2>
+
+                <p>Sign in to continue</p>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Email Address"
+                        autocomplete="email"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Password"
+                        autocomplete="current-password"
+                        required>
+
+                    <span id="togglePassword">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                    </span>
+
+                </div>
+
+                <div class="options">
+
+                    <label>
+
+                        <input type="checkbox" id="rememberMe">
+
+                        Remember Me
+
+                    </label>
+
+                    <a href="javascript:void(0)">Forgot Password (Coming Soon)</a>
+
+                </div>
+
+                <button type="submit">Login</button>
+
+                <p class="register-link">
+                    New to CRMPro?
+                    <a href="register.html">Create an Account</a>
+                </p>
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="login.js"></script>
+
+
+</body>
+
+</html>

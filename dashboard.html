@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CRMPro | Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <span>CRMPro</span>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                Dashboard
+
+            </li>
+
+            <li onclick="window.location='customers.html'">
+
+                <i class="fa-solid fa-users"></i>
+
+                Customers
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Leads
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-file-invoice"></i>
+
+                Sales
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                Reports
+
+            </li>
+
+            <li id="logout">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main">
+
+        <!-- Top Bar -->
+
+        <div class="topbar">
+
+            <h2>Dashboard</h2>
+
+            <div class="profile">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <img src="https://ui-avatars.com/api/?name=Admin" alt="User">
+
+            </div>
+
+        </div>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3 id="customerCount">0</h3>
+
+                <p>Total Customers</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                <h3 id="leadCount">0</h3>
+
+                <p>New Leads</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                <h3>₹2,35,000</h3>
+
+                <p>Monthly Revenue</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h3>92%</h3>
+
+                <p>Conversion Rate</p>
+
+            </div>
+
+        </section>
+
+        <!-- Recent Activity -->
+
+        <section class="activity">
+
+            <h3>Recent Activities</h3>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Customer</th>
+
+                        <th>Action</th>
+
+                        <th>Date</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Rahul Sharma</td>
+
+                        <td>Lead Created</td>
+
+                        <td>Today</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Priya Singh</td>
+
+                        <td>Quotation Sent</td>
+
+                        <td>Yesterday</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Amit Kumar</td>
+
+                        <td>Customer Added</td>
+
+                        <td>2 Days Ago</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+<section class="charts">
+
+...
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+<script src="storage.js"></script>
+<!-- Charts Section -->
+<section class="charts">
+
+    <div class="chart-card">
+
+        <h3>Monthly Customer Growth</h3>
+
+        <canvas id="customerChart"></canvas>
+
+    </div>
+
+    <div class="chart-card">
+
+        <h3>Lead Sources</h3>
+
+        <canvas id="leadChart"></canvas>
+
+    </div>
+
+</section>
+
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+
+</html>
